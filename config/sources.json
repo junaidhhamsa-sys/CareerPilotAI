@@ -1,0 +1,1009 @@
+{
+  "max_age_days": 30,
+  "priority_age_days": 15,
+  "sources": [
+    {
+      "name": "OKX official Greenhouse board",
+      "type": "greenhouse",
+      "board": "OKX",
+      "company": "OKX",
+      "career_page": "https://job-boards.greenhouse.io/OKX",
+      "notes": "Official public board; discovery still filters for UAE technology vacancies."
+    },
+    {
+      "name": "Bayut | dubizzle official Workable career page",
+      "type": "workable",
+      "account": "bayutdubizzle",
+      "company": "Bayut | dubizzle"
+    },
+    {
+      "name": "GSS Tech Group official Workable career page",
+      "type": "workable",
+      "account": "gsstech-group",
+      "company": "GSS Tech Group"
+    },
+    {
+      "name": "Robusta official Workable career page",
+      "type": "workable",
+      "account": "robusta",
+      "company": "Robusta"
+    },
+    {
+      "name": "Deeplight official Workable career page",
+      "type": "workable",
+      "account": "deeplight",
+      "company": "Deeplight"
+    },
+    {
+      "name": "ADIA official Workable career page",
+      "type": "workable",
+      "account": "adia",
+      "company": "Abu Dhabi Investment Authority"
+    },
+    {
+      "name": "Whiteshield official Workable career page",
+      "type": "workable",
+      "account": "whiteshield",
+      "company": "Whiteshield"
+    },
+    {
+      "name": "Talentgrator official Workable career page",
+      "type": "workable",
+      "account": "talentgratorjobs",
+      "company": "Talentgrator"
+    },
+    {
+      "name": "Jobicy remote jobs (UAE filter)",
+      "type": "jobicy",
+      "geo": "united-arab-emirates",
+      "count": 50
+    },
+    {
+      "name": "Arbeitnow public job feed",
+      "type": "arbeitnow"
+    },
+    {
+      "name": "InterSystems public Greenhouse board",
+      "type": "greenhouse",
+      "board": "intersystems",
+      "company": "InterSystems"
+    },
+    {
+      "name": "Lean Technologies public Ashby board",
+      "type": "ashby",
+      "org": "LeanTech",
+      "company": "Lean Technologies",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/LeanTech?includeCompensation=true",
+      "career_page": "https://jobs.ashbyhq.com/LeanTech",
+      "verified_at": "2026-11-30",
+      "notes": "Public employer board: 7 listings, 4 UAE, including Dubai Senior Software Engineer and Software Engineering Manager (8+ years of engineering experience). Both official posting links were reachable."
+    },
+    {
+      "name": "Careem public Greenhouse board",
+      "type": "greenhouse",
+      "board": "careem",
+      "company": "Careem",
+      "verified_at": "2026-11-30",
+      "notes": "Public board reachable: 9 listings, 5 UAE; none were technical in this snapshot. Retained for future coverage."
+    },
+    {
+      "name": "Cobblestone Energy public Greenhouse board",
+      "type": "greenhouse",
+      "board": "cobblestoneenergy4",
+      "company": "Cobblestone Energy"
+    },
+    {
+      "name": "AIFT public Greenhouse board",
+      "type": "greenhouse",
+      "board": "aift",
+      "company": "AIFT",
+      "url": "https://boards-api.greenhouse.io/v1/boards/aift/jobs?content=true",
+      "career_page": "https://job-boards.greenhouse.io/aift",
+      "verified_at": "2026-11-30",
+      "notes": "Public employer board: 28 listings, 3 technical roles listing UAE among their locations, including UAE-only Senior Site Reliability Engineer (5–6 years), multi-location AI Security Analyst (0–2 years), and Machine Learning Engineer Lead (5+ years). The three official posting links were reachable."
+    },
+    {
+      "name": "Brain Co. public Ashby board",
+      "type": "ashby",
+      "org": "brainco",
+      "company": "Brain Co.",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/brainco?includeCompensation=true",
+      "career_page": "https://jobs.ashbyhq.com/brainco",
+      "verified_at": "2026-11-30",
+      "notes": "Public employer board: 47 listings; six UAE postings passed the All IT check, including Abu Dhabi IT Engineer and AI Platform Engineer, Infrastructure (5+ years). Five were older than 30 days but still publicly listed with reachable posting links."
+    },
+    {
+      "name": "Ziina public Ashby board",
+      "type": "ashby",
+      "org": "ziina",
+      "company": "Ziina"
+    },
+    {
+      "name": "MultiBank Digital public Ashby board",
+      "type": "ashby",
+      "org": "mexdigital",
+      "company": "MultiBank Digital"
+    },
+    {
+      "name": "OpenAI public Ashby board",
+      "type": "ashby",
+      "org": "openai",
+      "company": "OpenAI"
+    },
+    {
+      "name": "Cognite public Greenhouse board",
+      "type": "greenhouse",
+      "board": "cognite",
+      "company": "Cognite",
+      "url": "https://boards-api.greenhouse.io/v1/boards/cognite/jobs?content=true",
+      "career_page": "https://job-boards.eu.greenhouse.io/cognite",
+      "verified_at": "2026-11-30",
+      "notes": "Public employer board: 62 listings, 5 UAE, including Abu Dhabi Senior Data Scientist (5+ years) and Senior Solution Architect (8+ years). Both official posting links were reachable."
+    },
+    {
+      "name": "LinkedIn Jobs (manual portal)",
+      "type": "manual",
+      "category": "portal",
+      "mode": "manual",
+      "company": "",
+      "url": "https://www.linkedin.com/jobs/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Manual access only. No documented public jobs API; LinkedIn's official job APIs are partner-only (Talent Solutions). Probed undocumented guest JSON endpoint: HTTP 200 text/html JS anti-bot redirect to linkedin.com, not JSON; public jobs sea"
+    },
+    {
+      "name": "Indeed UAE (manual portal)",
+      "type": "manual",
+      "category": "portal",
+      "mode": "manual",
+      "company": "",
+      "url": "https://ae.indeed.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Manual access only. Legacy public RSS search feed retired: /rss?... HTTP 404 on ae.indeed.com and www.indeed.com. Jobs search page HTTP 403 bot wall. Indeed's documented Job Sync API / Job Sync XML are employer-side publishing integrations "
+    },
+    {
+      "name": "NaukriGulf (manual portal)",
+      "type": "manual",
+      "category": "portal",
+      "mode": "manual",
+      "company": "",
+      "url": "https://www.naukrigulf.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Manual access only. No documented free RSS/JSON feed. Probed /jobs and /rss: curl HTTP 000 (HTTP/2 INTERNAL_ERROR); HTTP/1.1 retry to root timed out with 0 bytes. Public automated access unavailable; no bypass attempted. Manual UI only."
+    },
+    {
+      "name": "Bayt (manual portal)",
+      "type": "manual",
+      "category": "portal",
+      "mode": "manual",
+      "company": "",
+      "url": "https://www.bayt.com/en/uae/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Manual access only. Public search page HTTP 200 HTML. No documented public feed/API: /en/rss/ and /en/rss/jobs/ both HTTP 404. Email job alerts are account-based (login required). Manual only."
+    },
+    {
+      "name": "GulfTalent (manual portal)",
+      "type": "manual",
+      "category": "portal",
+      "mode": "manual",
+      "company": "",
+      "url": "https://www.gulftalent.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Manual access only. No documented public feed. All probed endpoints (/jobs, /jobs/q-dubai, /rss.xml) returned HTTP 403 with Cloudflare 'Just a moment...' challenge. Public automated access blocked; no bypass attempted. Manual only."
+    },
+    {
+      "name": "Foundit Gulf (manual portal)",
+      "type": "manual",
+      "category": "portal",
+      "mode": "manual",
+      "company": "",
+      "url": "https://www.founditgulf.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Manual access only. Official Gulf site is founditgulf.com (foundit.ae no longer resolves). /home HTTP 200 HTML but /search/jobs HTTP 403 (368-byte block page) and /rss HTTP 404/empty. No documented free feed/API; no login-free machine-reada"
+    },
+    {
+      "name": "Glassdoor (manual portal)",
+      "type": "manual",
+      "category": "portal",
+      "mode": "manual",
+      "company": "",
+      "url": "https://www.glassdoor.com/Job/united-arab-emirates-jobs-SRCH_IL.0,20_IN6.htm",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Manual access only. Glassdoor Help Center states it no longer supports API partnerships; documented v1 partner endpoint returned HTTP 410 Gone; UAE jobs search page HTTP 403. No public feed; partner keys (t.p/t.k) not issuable. Manual only."
+    },
+    {
+      "name": "Wellfound (manual portal)",
+      "type": "manual",
+      "category": "portal",
+      "mode": "manual",
+      "company": "",
+      "url": "https://wellfound.com/jobs",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Manual access only. No documented public jobs API/RSS. /jobs HTTP 200 client-rendered HTML; /rss and /api/jobs both HTTP 404. No login-free structured feed found. Manual only."
+    },
+    {
+      "name": "Dubizzle Jobs (manual portal)",
+      "type": "manual",
+      "category": "portal",
+      "mode": "manual",
+      "company": "",
+      "url": "https://dubizzle.com/en/jobs/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Manual access only. Job search and both RSS-path probes returned the same 5,996-byte HTML shell with Incapsula bot protection (NOINDEX, _Incapsula_Resource script). No documented public feed/API; no bypass attempted. Manual only."
+    },
+    {
+      "name": "Dubai Careers (manual portal)",
+      "type": "manual",
+      "category": "portal",
+      "mode": "manual",
+      "company": "",
+      "url": "https://dubaicareers.ae/en/pages/default.aspx",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Manual access only. Official Oracle Taleo career section; public job search HTTP 200 HTML (~305 openings). Taleo's RSS feature is documented but administrator-enabled and disabled by default ('RSS Feed Activation' = No). Probed /rss.ftl -> "
+    },
+    {
+      "name": "Abu Dhabi Government careers (manual portal)",
+      "type": "manual",
+      "category": "portal",
+      "mode": "manual",
+      "company": "",
+      "url": "https://www.tamm.abudhabi/en/life-events/individual/WorkEducation/Employment",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Manual access only. Official gateway is TAMM (abudhabi.ae/careers redirects there); 'Self-Nomination to a Job Vacancy' requires UAEPASS login. No public jobs RSS/JSON/API documented; jobs.abudhabi.ae unreachable (HTTP 000). Manual, authenti"
+    },
+    {
+      "name": "Sharjah Government careers (manual portal)",
+      "type": "manual",
+      "category": "portal",
+      "mode": "manual",
+      "company": "",
+      "url": "https://dhr.gov.ae/en/e-services/services-for-job-seekers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Manual access only. No central public Sharjah vacancies feed/API. Job-seeker e-services are on Sharjah DHR and require registration/login; directorate pages (e.g. dpw.sharjah.ae/en/jobs) point to those services, and sharjah.ae/en/careers re"
+    },
+    {
+      "name": "Gulf News Careers (manual portal)",
+      "type": "manual",
+      "category": "portal",
+      "mode": "manual",
+      "company": "",
+      "url": "https://classifieds.gulfnews.com/jobs/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Manual access only. Classifieds jobs search HTTP 200 HTML (~120 listings). No documented RSS/API: /jobs/rss, /rss/jobs and /jobs/feed/ all silently redirect to the same HTML jobs page (HTTP 200). Gulf News 'Work with Us' is an email/CV page"
+    },
+    {
+      "name": "Laimoon (manual portal)",
+      "type": "manual",
+      "category": "portal",
+      "mode": "manual",
+      "company": "",
+      "url": "https://www.laimoon.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Manual access only. No documented free feed/API. /jobs and /rss return HTTP 301 to courses.laimoon.com, which failed to resolve/connect in probes (HTTP 000); laimoon.com homepage HTTP 200 but no job feed link. Jobs section effectively unrea"
+    },
+    {
+      "name": "G42 official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "G42",
+      "url": "https://careers.g42.ai/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Phenom People; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Core42 official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Core42",
+      "url": "https://www.core42.ai/careers/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: SuccessFactors; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "AI71 official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "AI71",
+      "url": "https://www.ai71.ai/careers/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Presight official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Presight",
+      "url": "https://www.presight.ai/our-people",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "AIQ official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "AIQ",
+      "url": "https://aiq.ae/join-us/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "TII official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "TII",
+      "url": "https://www.tii.ae/careers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Phenom People; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Microsoft official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Microsoft",
+      "url": "https://careers.microsoft.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Amazon official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Amazon",
+      "url": "https://www.amazon.jobs/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Google official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Google",
+      "url": "https://www.google.com/about/careers/applications/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "IBM official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "IBM",
+      "url": "https://www.ibm.com/careers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Oracle official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Oracle",
+      "url": "https://www.oracle.com/careers/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "SAP official smartrecruiters feed",
+      "type": "smartrecruiters",
+      "company": "SAP",
+      "category": "company",
+      "mode": "automatic",
+      "url": "https://api.smartrecruiters.com/v1/companies/SAPITBusinessSysteme/postings",
+      "career_page": "https://careers.sap.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Public smartrecruiters feed verified 200 with UAE locations; official careers page: https://careers.sap.com/",
+      "account": "SAPITBusinessSysteme"
+    },
+    {
+      "name": "NVIDIA official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "NVIDIA",
+      "url": "https://www.nvidia.com/en-us/about-nvidia/careers/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Salesforce official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Salesforce",
+      "url": "https://careers.salesforce.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Cisco official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Cisco",
+      "url": "https://www.cisco.com/c/en/us/about/careers.html",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Dell Technologies official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Dell Technologies",
+      "url": "https://jobs.dell.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Oracle Fusion/HCM, SuccessFactors; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Huawei official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Huawei",
+      "url": "https://career.huawei.com/en",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Noon official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Noon",
+      "url": "https://www.noon.com/uae-en/careers/ZDF3BF2DB3EAED3923B45Z/p/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 0; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Talabat official smartrecruiters feed",
+      "type": "smartrecruiters",
+      "company": "Talabat",
+      "category": "company",
+      "mode": "automatic",
+      "url": "https://api.smartrecruiters.com/v1/companies/DeliveryHero/postings?country=ae&limit=100",
+      "career_page": "https://careers.deliveryhero.com/talabat/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Public SmartRecruiters UAE-filtered feed returned 48 active postings on 2026-11-28, including talabat's Dubai Software Engineer I - Backend opening. The global first page omitted it.",
+      "account": "DeliveryHero"
+    },
+    {
+      "name": "Virtua Advanced Solution official SmartRecruiters feed",
+      "type": "smartrecruiters",
+      "company": "Virtua Advanced Solution",
+      "category": "company",
+      "mode": "automatic",
+      "url": "https://api.smartrecruiters.com/v1/companies/VirtuaAdvancedSolution/postings?country=ae&limit=100",
+      "career_page": "https://careers.smartrecruiters.com/VirtuaAdvancedSolution",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official UAE-filtered board returned an Abu Dhabi Data Analyst posting on verification. The posting explicitly requires Arabic fluency; it does not state a minimum number of years.",
+      "account": "VirtuaAdvancedSolution"
+    },
+    {
+      "name": "Kitopi official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Kitopi",
+      "url": "https://www.kitopi.com/careers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Lever; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Tabby official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Tabby",
+      "url": "https://www.tabby.ai/careers/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Tamara official greenhouse feed",
+      "type": "greenhouse",
+      "company": "Tamara",
+      "category": "company",
+      "mode": "automatic",
+      "url": "https://boards-api.greenhouse.io/v1/boards/tamara/jobs?content=true",
+      "career_page": "https://www.tamara.co/careers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Public greenhouse feed verified 200 with UAE locations; official careers page: https://www.tamara.co/careers",
+      "board": "tamara"
+    },
+    {
+      "name": "Property Finder official rss feed",
+      "type": "rss",
+      "company": "Property Finder",
+      "category": "company",
+      "mode": "automatic",
+      "url": "https://propertyfinder.teamtailor.com/jobs.rss",
+      "career_page": "https://www.propertyfinder.com/careers/job-search/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Public rss feed verified 200 with UAE locations; official careers page: https://www.propertyfinder.com/careers/job-search/"
+    },
+    {
+      "name": "e& official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "e&",
+      "url": "https://www.eand.com/careers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Oracle Fusion/HCM; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "du official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "du",
+      "url": "https://www.du.ae/careers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Emirates NBD official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Emirates NBD",
+      "url": "https://emiratesnbd.talentera.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Talentera; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Mashreq official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Mashreq",
+      "url": "https://www.mashreq.com/en/uae/about-us/careers/jobs/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "FAB official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "FAB",
+      "url": "https://www.bankfab.com/en-ae/about-fab/careers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Oracle Fusion/HCM; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "ADCB official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "ADCB",
+      "url": "https://www.adcbcareers.com/gb/en/home",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Phenom People; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Dubai Islamic Bank official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Dubai Islamic Bank",
+      "url": "https://careers.dib.ae/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Talentera; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Emirates Islamic official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Emirates Islamic",
+      "url": "https://www.emiratesislamic.ae/en/about-us/careers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Oracle Fusion/HCM; HTTP 403; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Wio Bank official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Wio Bank",
+      "url": "https://wio.io/careers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "HSBC UAE official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "HSBC UAE",
+      "url": "https://www.hsbc.com/careers/where-we-hire/united-arab-emirates",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Accenture official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Accenture",
+      "url": "https://www.accenture.com/ae-en/careers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Workday; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Deloitte official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Deloitte",
+      "url": "https://www.deloitte.com/middle-east/en/careers.html",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "PwC official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "PwC",
+      "url": "https://www.pwc.com/m1/en/careers.html",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "EY official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "EY",
+      "url": "https://www.ey.com/en_ae/careers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "KPMG official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "KPMG",
+      "url": "https://kpmg.com/ae/en/careers.html",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Oracle Fusion/HCM; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Capgemini official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Capgemini",
+      "url": "https://www.capgemini.com/ae-en/jobs/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Cognizant official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Cognizant",
+      "url": "https://careers.cognizant.com/us-en/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 403; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Infosys official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Infosys",
+      "url": "https://www.infosys.com/careers.html",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 403; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "TCS official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "TCS",
+      "url": "https://www.tcs.com/careers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 403; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Wipro official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Wipro",
+      "url": "https://www.wipro.com/careers/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: SuccessFactors; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "HCLTech official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "HCLTech",
+      "url": "https://careers.hcltech.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: SuccessFactors; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Tech Mahindra official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Tech Mahindra",
+      "url": "https://careers.techmahindra.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "LTIMindtree official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "LTIMindtree",
+      "url": "https://careers.ltm.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: SuccessFactors; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Emirates Group official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Emirates Group",
+      "url": "https://www.emiratesgroupcareers.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Etihad official smartrecruiters feed",
+      "type": "smartrecruiters",
+      "company": "Etihad",
+      "category": "company",
+      "mode": "automatic",
+      "url": "https://api.smartrecruiters.com/v1/companies/EtihadAirways5/postings",
+      "career_page": "https://careers.etihad.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Public smartrecruiters feed verified 200 with UAE locations; official careers page: https://careers.etihad.com/",
+      "account": "EtihadAirways5"
+    },
+    {
+      "name": "flydubai official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "flydubai",
+      "url": "https://careers.flydubai.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: iCIMS; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Air Arabia official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Air Arabia",
+      "url": "https://careers.airarabia.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Phenom People; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "EDGE official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "EDGE",
+      "url": "https://careers.edgegroup.ae/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: SuccessFactors; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Mubadala official smartrecruiters feed",
+      "type": "smartrecruiters",
+      "company": "Mubadala",
+      "category": "company",
+      "mode": "automatic",
+      "url": "https://api.smartrecruiters.com/v1/companies/Masdar/postings",
+      "career_page": "https://www.mubadala.com/en/careers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Public smartrecruiters feed verified 200 with UAE locations; official careers page: https://www.mubadala.com/en/careers",
+      "account": "Masdar"
+    },
+    {
+      "name": "ADNOC official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "ADNOC",
+      "url": "https://jobs.adnoc.ae/us/en/home",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Phenom People; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "RTA official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "RTA",
+      "url": "https://www.rta.ae/wps/portal/rta/ae/home/about-rta/careers",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: SuccessFactors; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "DP World official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "DP World",
+      "url": "https://www.dpworld.com/careers/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "AD Ports Group official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "AD Ports Group",
+      "url": "https://www.adportsgroup.com/careers/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Oracle Fusion/HCM; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Emaar official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Emaar",
+      "url": "https://www.emaar.com/en/careers/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Oracle Fusion/HCM; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Majid Al Futtaim official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Majid Al Futtaim",
+      "url": "https://careers.majidalfuttaim.com/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: Phenom People; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Al-Futtaim official careers page",
+      "type": "manual",
+      "category": "company",
+      "mode": "manual",
+      "company": "Al-Futtaim",
+      "url": "https://www.alfuttaim.com/en/careers/",
+      "enabled": true,
+      "verified_at": "2026-11-28",
+      "notes": "Official careers page; recruitment system: unknown; HTTP 200; no permitted public feed confirmed — import real links manually."
+    },
+    {
+      "name": "Chalhoub Group official careers page",
+      "type": "teamtailor",
+      "category": "company",
+      "mode": "automatic",
+      "company": "Chalhoub Group",
+      "url": "https://careers.chalhoubgroup.com/jobs.rss",
+      "career_page": "https://careers.chalhoubgroup.com/",
+      "enabled": true,
+      "verified_at": "2026-11-30",
+      "notes": "Official Teamtailor RSS returned 100 listings in the 2026-11-30 audit, including Dubai SAP MM/SD Functional Consultant and Cyber Defense Lead (10+ years each). Enabled after offline support for nested feed locations; no live recheck."
+    },
+    {
+      "name": "Palazzo Versace Dubai official Recruitee feed",
+      "type": "recruitee",
+      "org": "palazzoversacedubai",
+      "company": "Palazzo Versace Dubai",
+      "enabled": true,
+      "url": "https://palazzoversacedubai.recruitee.com/api/offers/",
+      "verified_at": "2026-11-28",
+      "notes": "Public employer offers API; verified the Dubai AI and Digital Innovation internship and its posting date."
+    }
+  ],
+  "additional_source_examples": [
+    {
+      "name": "Example Greenhouse employer board",
+      "type": "greenhouse",
+      "board": "replace-with-real-board-token",
+      "company": "Employer name"
+    },
+    {
+      "name": "Example Lever employer board",
+      "type": "lever",
+      "site": "replace-with-real-site-name",
+      "company": "Employer name"
+    }
+  ],
+  "source_verification_date": "2026-11-28",
+  "source_policy": "Free public feeds and official career pages only. Manual-only sources are never fetched; import links from those portals yourself."
+}
