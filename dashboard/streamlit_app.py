@@ -96,11 +96,8 @@ def _web_link(value: str) -> str | None:
 
 
 st.set_page_config(page_title="CareerPilotAI", page_icon="🧭", layout="wide")
-st.title("CareerPilotAI — UAE early-career roles")
-st.caption(
-    "Local-only dashboard. Automatic submission is disabled; the Refresh Jobs "
-    "button only searches free public feeds and official career pages."
-)
+st.title("CareerPilotAI")
+st.caption("Finds job openings, removes duplicates and helps you track applications.")
 
 outcome = st.session_state.pop("refresh_outcome", None)
 refresh_error = st.session_state.pop("refresh_error", None)
